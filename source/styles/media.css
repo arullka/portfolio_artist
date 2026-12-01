@@ -3,6 +3,19 @@
         background-color: black;
     }
 } */
+@media (min-width: 1500px) {
+    .header {
+        width: 1440px;
+    }
+    .main {
+        width: 1440px;
+    }
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
 
 @media (max-width: 1150px) {
     .main {
@@ -47,5 +60,11 @@
     }
     .pink-chair {
         display: none;
+    }
+    .footer p {
+        display: none;
+    }
+    .logo {
+        display: flex;
     }
 }

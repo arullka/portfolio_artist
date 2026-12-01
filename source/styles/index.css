@@ -1,10 +1,49 @@
 @font-face {
-  font-family: 'Gilroy';
-  src: local('Gilroy'),
-       url('../fonts/Gilroy-Thin.woff2') format('woff2'),
-       url('../fonts/Gilroy-Thin.woff') format('woff'),
-       url('../fonts/Gilroy-Thin.ttf') format('ttf'),
-       url('../fonts/Gilroy-Thin.eot') format('eot');
+    font-family: 'Gilroy';
+    src: url('Gilroy-Bold.eot');
+    src: local('Gilroy Bold'), local('Gilroy-Bold'),
+        url('../fonts/Gilroy-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Gilroy-Bold.woff2') format('woff2'),
+        url('../fonts/Gilroy-Bold.woff') format('woff'),
+        url('../fonts/Gilroy-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: bold;
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('Gilroy-Light.eot');
+    src: local('Gilroy Light'), local('Gilroy-Light'),
+        url('../fonts/Gilroy-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Gilroy-Light.woff2') format('woff2'),
+        url('../fonts/Gilroy-Light.woff') format('woff'),
+        url('../fonts/Gilroy-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('Gilroy-Medium.eot');
+    src: local('Gilroy Medium'), local('Gilroy-Medium'),
+        url('../fonts/Gilroy-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Gilroy-Medium.woff2') format('woff2'),
+        url('../fonts/Gilroy-Medium.woff') format('woff'),
+        url('../fonts/Gilroy-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('Gilroy-Medium.eot');
+    src: local('Gilroy Medium'), local('Gilroy-Medium'),
+        url('../fonts/Gilroy-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Gilroy-Medium.woff2') format('woff2'),
+        url('../fonts/Gilroy-Medium.woff') format('woff'),
+        url('../fonts/Gilroy-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
 }
 
 * {
@@ -17,13 +56,27 @@ body {
     background-color: #F9F1F0;
 }
 
-a {
+a, p{
     text-decoration: none;
     font-family: 'Gilroy';
+    font-weight: 300;
 }
-
-h1, h2, h3, p {
+h1 {
     font-family: 'Gilroy';
+    font-weight: bold;
+}
+h2, h3 {
+    font-family: 'Gilroy';
+    font-weight: 500;
+}
+.italic {
+    font-family: 'Gilroy';
+    font-weight: 300;
+    font-style: italic;
+}
+.medium {
+    font-family: 'Gilroy';
+    font-weight: 500;
 }
 
 .header {
@@ -200,4 +253,8 @@ h1, h2, h3, p {
     background-color: #FADCD9;
     border-radius: 20px;
     align-items: center;
+}
+
+.logo {
+    display: none; 
 }
