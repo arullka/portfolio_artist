@@ -64,19 +64,28 @@ a, p{
 h1 {
     font-family: 'Gilroy';
     font-weight: bold;
+    font-size: 56px;
 }
 h2, h3 {
     font-family: 'Gilroy';
     font-weight: 500;
 }
+
+.logo-italic {
+    font-family: 'Gilroy';
+    font-weight: 300;
+    font-style: italic;
+    font-size: 25px;
+}
+.logo-medium {
+    font-family: 'Gilroy';
+    font-weight: 500;
+    font-size: 25px;
+}
 .italic {
     font-family: 'Gilroy';
     font-weight: 300;
     font-style: italic;
-}
-.medium {
-    font-family: 'Gilroy';
-    font-weight: 500;
 }
 
 .header {
@@ -127,12 +136,6 @@ h2, h3 {
     width: 119px;
     height: 119px;
     /* padding: 34px 30px 0px 416px; */
-}
-
-.artist-up__text h1{
-    /* padding: 72px 66px 86px 24px; */
-    /* margin: 24px; */
-    width: 84%;
 }
 
 .artist-up__photo {
