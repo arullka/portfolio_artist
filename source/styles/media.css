@@ -24,6 +24,24 @@
     }
 }
 
+@media (960px <= width <= 1150px) {
+    .header {
+       width: 960px;
+       margin-bottom: 0px;
+    }
+    .main {
+        width: 960px;
+    }
+    .artist-up__text {
+        width: 600px;
+    }
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
 @media (max-width: 620px) {
     .artist-up__photo {
         display: none;
@@ -49,6 +67,15 @@
         margin-top: 20px;
         /* flex-direction: column; */
     }
+     .pink-chair {
+        display: none;
+    }
+    .footer p {
+        display: none;
+    }
+    .logo {
+        display: flex;
+    }
 }
 
 @media (max-width: 400px) {
@@ -59,13 +86,4 @@
     .artist-down__info {
         width: 100%;
     }
-    .pink-chair {
-        display: none;
-    }
-    .footer p {
-        display: none;
-    }
-    .logo {
-        display: flex;
-    }
-}
+}   
